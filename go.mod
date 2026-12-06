@@ -2,9 +2,10 @@ module github.com/ngyuki/gmail-filter-sync
 
 go 1.26.8
 
-require github.com/google/go-jsonnet v0.20.0
+require github.com/google/go-jsonnet v0.22.0
 
 require (
-	gopkg.in/yaml.v2 v2.2.8 // indirect
-	sigs.k8s.io/yaml v1.1.0 // indirect
+	golang.org/x/crypto v0.45.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
+	sigs.k8s.io/yaml v1.4.0 // indirect
 )
